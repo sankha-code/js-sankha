@@ -1,0 +1,26 @@
+/* *{
+    margin:0px;
+    padding:0px;
+} */
+#register{
+    background-color: aquamarine;
+    border: 2px dashed burlywood;
+    background-image:linear-gradient(red,rgb(253, 253, 247));
+    
+}
+div{
+    /* border: 2px solid black;
+    margin-top: 20px;
+    padding: 10px; */
+
+}
+label{
+    margin: 20px;
+   
+}
+#btn{
+    /* border: 2px solid black; */
+    margin-left:50px;
+    border-radius: 10%;
+    background-color: rgb(12, 123, 220);
+}

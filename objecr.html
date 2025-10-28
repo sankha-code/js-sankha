@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //by using object constructor
+        let obj=new Object();
+        console.log(obj);
+        obj.id=100;
+        obj.name="ram";
+        console.log(obj);
+        //by using literal way
+
+        let a={
+            id:100,
+            name:"ram"
+        }
+        console.log(a);
+        //by using constructor function
+        function add(id,name){
+            this.id=id;
+            this.name=name;
+        }
+        let b=new add(100,"ram");
+        console.log(b);
+        //by using class
+        class Sample{
+            constructor(id,name){
+                //console.log("i am constructor");
+                this.id=id;
+                this.name=name;
+                
+            }
+        }
+        let c=new Sample(100,"ram");
+        console.log(c);
+        
+        
+        
+        
+        
+    </script>
+</body>
+</html>

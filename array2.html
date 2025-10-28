@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr=[10,20,10,30,10,40,10,50];
+        console.log(arr.indexOf(10));
+        console.log(arr.lastIndexOf(10));
+        console.log(arr.includes(10));
+
+        let brr=[5,3,1,2,4];
+        console.log(brr.sort((x,y)=>{return x-y}));
+        console.log(brr.sort((x,y)=>{return y-x}));
+
+        let str=["mango","apple","orange","strawberry","banana"];
+        console.log(str.sort());
+
+        //some
+
+        let age=[10,11,12,1,31,4,14,18];
+        console.log(age.some((elem)=>{
+            return elem>=18;
+        }));
+        
+        
+        
+        
+        
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //slice
+        let arr=[10,20,30,40,50];
+        console.log(arr.slice(0,3));
+        console.log(arr);
+        //splice
+        let brr=[100,200,300,400,500];
+        console.log(brr.splice(1,2,"hi","hello","bye"));
+        console.log(brr);
+        //join
+        let str="hello";
+        let str1=str.split("");
+        console.log(str1);
+        let str2=str1.join("");
+        console.log(str2);
+        //reverse()
+        let a=[10,20,30,40,50];
+        let rev=a.reverse();
+        console.log(rev);
+        let str3="qspiders";
+        let reve=str3.split("").reverse().join("");
+        console.log(reve);
+        //concat()
+        let b=["Rachuuuu"];
+        let c=["Rajjjj"];
+        let d=b.concat(c);
+        console.log(d);
+        //map
+        let e=[10,20,30,40,50];
+        for(let i=0;i.length;i++){
+            console.log(e[i]);
+        }
+        let aa=arr.map((element,index,array)=>{
+            //console.log(array);
+            return element+" "+index+" "+array;
+        })
+        console.log(aa);
+
+        //foreach()
+        let f=[10,20,30,40,50]
+        let bb=f.forEach((ele,index,array)=>{
+            //console.log(ele+" "+index+" "+array);
+            return ele;
+
+        })
+        console.log(bb);
+        //filter()
+        let g=[5,3,1,4,2];
+        // for(let i=0;i<g.length;i++){
+        //     if(g[i]%2==0){
+        //         console.log(g[i]);
+                
+        //     }
+        // }
+        let dd=g.filter((ele)=>{
+            return ele%2==0;
+        })
+        console.log(dd);
+        
+        //reduce();
+        let h=[10,20,30,40,50];
+        let ee=h.reduce((ele,accu)=>{
+            return ele+accu;
+        })
+        console.log(ee);
+        
+        
+        
+        
+        
+        
+    </script>
+</body>
+</html>

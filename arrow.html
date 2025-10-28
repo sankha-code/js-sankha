@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let aa=()=>{
+            console.log("Hiiii");
+        }
+        aa()
+        //rules
+        let a=()=>console.log("Rule 1");
+        a();
+
+        let b=()=>{
+            console.log("Hii");
+            console.log("Hello");
+        }
+        b();
+
+        let c=a=>{
+            console.log(a);
+        }
+        c(10);
+
+        let d=(a,b)=>{
+            console.log(a,b);
+        }
+        d(10,20);
+
+        let e=_=>{
+            console.log("Rule 5");
+        }
+        e();
+
+        //funtion hoisting
+        // bb()
+        // let bb=()=>{
+        //     console.log("Hoisting");
+        // }
+
+        let cc=(a,b,c)=>{
+            console.log(a+b+c);
+        }
+        cc(10,20,30);
+
+        let dd=()=>{
+            return 10;
+        }
+        console.log(dd());
+
+        //this
+        let ee=()=>{
+            console.log(this);
+        }
+        ee()
+    </script>
+</body>
+</html>

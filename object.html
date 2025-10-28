@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var obj={
+            id:100,
+            name:"ram"
+        }
+        // console.log(obj);
+        // Object.freeze(obj);
+        // console.log(Object.isFrozen(obj));
+        
+        // obj.age=21;
+        // console.log(obj);
+        // console.log(obj.name);
+        // obj.name=25;
+        
+        // console.log(obj);
+        // delete(obj.name)
+        // console.log(obj);
+        
+        //seal()
+        Object.seal(obj)
+        console.log(Object.isSealed(obj));
+        obj.address="kolkata";
+        console.log(obj);
+        console.log(obj.name);
+        obj.name="ramesh";
+        console.log(obj);
+        delete(obj.name)
+        console.log(obj);
+        //Object.keys()
+        console.log(Object.keys(obj));
+        //Object.values()
+        console.log(Object.values(obj));
+        //Object.entries()
+        console.log(Object.entries(obj));
+
+        let a={
+            id:100,
+            name:"ram",
+            age:22
+        }
+        for(let x in a){
+            console.log(x);
+            
+        }
+        let arr=[10,20,30,40,50]
+        for(let x of arr){
+            console.log(x);
+            
+        }
+        let str="helloooo"
+        for(let x of str){
+            console.log(x);
+            
+        }
+        let obj1={
+            id:100,
+            name:"ram",
+            age:21
+        }
+        console.log(obj1);
+        obj1.id=200;
+        obj1.name="ramesh";
+        obj1.age=25;
+        console.log(obj1);
+        //Object.assign();
+        let b={
+            id:1000,
+            name:"ritiwik",
+            age:30,
+            address:"kolkata"
+        }
+        let aa=Object.assign(obj1,b);
+        console.log(aa);
+        console.log(obj1);
+
+        let fruits=[
+            {name:"apple",price:250},
+            {name:"banana",price:100},
+            {name:"mango",price:200}
+        ]
+        function callback({price}){
+            return price>200?"high":"low";
+        }
+        let bb=Object.groupBy(fruits,callback)
+        console.log(bb);
+
+        let obj2={
+            id:100,
+            name:"ram",
+            skill:['java','python','web'],
+            data:function add(){
+                console.log(this);
+                
+            },
+            data1:()=>{
+                console.log(this);
+                
+
+            }
+
+        }
+        obj2.data();
+        obj2.data1();
+        obj2.skill.map((x)=>{
+            console.log(x);
+            
+        })
+        // let{data,data1}=obj2;
+        // data();
+        // data1();
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+    </script>
+</body>
+</html>

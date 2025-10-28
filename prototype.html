@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a={
+            id:100,
+            name:"ram"
+        }
+        let b={
+            address:"kolkata"
+        }
+        // a.__proto__=b;
+        // console.log(a.address);
+        
+        b.__proto__=a;
+        console.log(b.name);
+        
+    </script>
+</body>
+</html>

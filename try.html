@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //literal
+        var emp={
+            name:"raj",
+            id:123
+        }
+        console.log(emp.name);
+        //object constructor
+        var emp=new Object();
+        emp.name="raju",
+        emp.id=123
+        console.log(name.id);
+        console.log(emp);
+        //constructor function
+        function employee(name,id){
+            this.name=name;
+            this.id=id;
+        }
+        var emp1=new employee("dec",254);
+        var v2=new employee("abc",254);
+        console.log(emp1);
+        console.log(v2);
+
+        var emp={
+            name1:"ram",
+            id:123,
+            skills:["html","dsa","js","reacct"],
+            student:true,
+            job:"developer"
+
+        }
+        console.log(emp);
+        
+        // Object.freeze(emp);
+        // emp.name1="rani";
+        // delete emp.id;
+        // emp.sal="12lpa";
+        // console.log(emp);
+        // console.log(Object.isFrozen(emp));
+
+        //seal and isseal //update the value
+        // Object.seal(emp);
+        emp.name1="raja";
+        delete emp.id;
+        console.log(emp);
+        console.log(Object.isSealed(emp));
+
+        for(let x in emp){
+            console.log(x);//keys
+            
+        }
+        // for(let x of emp){
+        //     console.log(x);
+            
+        // }
+
+
+        class student{
+            constructor(name1,id){
+                this.name1=name1;
+                this.id=id;
+
+            }
+        }
+        var std1=new student("raje",123);
+        var std2=new student('af',254);
+        console.log(std1);
+        console.log(std2);
+        
+        var student1={
+            name1:"raju",
+            id:154,
+            add:{
+                road:"8th cross "
+            }
+        }
+        console.log(student1.name1);
+       let {add}=student1;
+       console.log(student1.name1);
+       
+        console.log(student1.add.road);
+        console.log(add.road);
+        
+        
+        
+        
+        
+        
+        
+        
+        
+    
+    </script>
+</body>
+</html>

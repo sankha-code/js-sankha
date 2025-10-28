@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //block scope
+        {
+            var a=10;
+            let b=20;
+            const c=30;
+            console.log(a);
+            console.log(b);
+            console.log(c);
+        }
+        console.log("outside the block "+a);
+        // console.log(b);
+        // console.log(c);
+        //fuction scope
+
+        function add(){
+            var x=10;
+            let y=20;
+            const z=30;
+            console.log(x+y+z);
+            
+        }
+        // console.log(x);
+        // console.log(y);
+        // console.log(z);
+        add();
+       var p=100;
+       let q=200;
+       const r=300;
+        function sub(){
+            console.log(p+q+r);
+        }
+        sub()
+        function mul(){
+            console.log(p*q*r);
+            
+        }
+        mul()
+
+       
+
+    </script>
+</body>
+</html>

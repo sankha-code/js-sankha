@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function add(){
+            let a=10;
+            let b=20;
+            let res=a+b;
+            console.log(res);
+            
+        }
+        add();
+
+        function add1(a,b){
+            let res=a+b;
+            console.log(res);
+        }
+        // add1(100,200);
+        // add1(1000,2000);
+        // let no=Number(prompt("enter the value of a"));
+        // let no1=Number(prompt("enter the value of b"));
+        // add1(no,no1);
+        //add1(Number(prompt("enter the value of a")),Number(prompt("enter the value of b")));
+
+        function add2(a,b){
+            //let a=10;
+            //let b=20;
+            return a+b;
+        }
+        // let a=add2();
+        // console.log(a);
+        //console.log(add2(Number(prompt("enter the for a ")),Number(prompt('enter the value for b'))));
+        //function hoisting
+        add4()
+        function add4(){
+            console.log("i am function hoisting");
+            
+        }
+        //add4
+        //this keyword
+        var aa=10;
+        add5()
+        function add5(){
+            var aa=20;
+            console.log(aa);
+            //console.log(this.aa);
+            console.log(this);
+            
+            
+
+        }
+      
+        
+
+        
+    </script>
+</body>
+</html>

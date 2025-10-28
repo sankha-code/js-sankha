@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a=100;
+        console.log(typeof a);
+        let b=75.26;
+        console.log(typeof b);
+
+        //parseInt()
+        let x=10/3
+        console.log(parseInt(x));
+        //parseFloat()
+        let x1=10/3;
+        console.log(parseFloat(x1));
+
+        let no=123456;
+        let count=0;
+        while(no!=0){
+            let rem=parseInt(no%10);
+            console.log(rem)
+            count++;
+            no=parseInt(no/10);
+            
+        }
+        //toFixed()
+        let y=10.77778888999;
+        console.log(y.toFixed(2));
+        //Number.isInteger()
+        let z=100;
+        console.log(Number.isInteger(z));
+        let z1=100.96;
+        console.log(Number.isInteger(z1));
+        //Number.isFininte()
+        let m=50/2;
+        console.log(Number.isFinite(m));
+        let m1=50/0;
+        console.log(Number.isFinite(m1));
+        //Number.isNan()
+        let n=NaN;
+        console.log(Number.isNaN(n));
+        let n1=100;
+        console.log(Number.isNaN(n1));
+        
+        
+
+        
+        
+
+        
+        
+        
+        
+        
+        
+    </script>
+    
+</body>
+</html>

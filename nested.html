@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //lexical scope and closure
+        // function add(){
+        //     let a=10;
+
+        //     function sub(){
+        //         let b=20;
+        //         console.log(b);
+        //         console.log(a);
+                
+                
+        //     }
+        //     sub();
+        // }
+        // add()
+        function add(){
+            let a=10;
+            console.log(a);
+            function sub() {
+                let b=20;
+                console.log(b);
+                function mul() {
+                    let c=30;
+                    console.log(c);
+                    
+                    
+                }
+                return mul;
+                
+                
+            }
+            return sub;
+            
+
+        }
+        add()()();
+
+    </script>
+</body>
+</html>

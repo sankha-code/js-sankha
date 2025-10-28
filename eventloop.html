@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    //     function add(){
+    //         console.log("i am add function");
+            
+    //     }
+    //     add();
+    //     function sub(){
+    //         console.log("i am sub function");
+            
+    //     }
+    //     sub();
+    //    setTimeout(()=>{
+    //     console.log("i am first function");
+        
+    //    },5000)
+    //    sub();
+       
+    //    function add(){
+    //     console.log("i am add function");
+        
+    //    }
+
+    //    setTimeout(()=>{
+    //     console.log("i am 2nd function");
+        
+    //    },3000)
+    async function add() {
+        let data=await fetch("https://api.github.com/users");
+        let finaldata=await data.json();
+        console.log(finaldata);
+    }
+    add();
+    console.log("hiii");
+    
+    </script>
+</body>
+</html>

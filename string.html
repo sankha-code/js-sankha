@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let str='hii';
+        console.log(typeof str);
+
+        let str1="hiii";
+        console.log(typeof str1);
+
+        let str2=`hii`;
+        console.log(typeof str2);
+        //string interpolation/template literal
+
+        let a=10;
+        let b=20;
+        console.log("the addition of a and b is a+b");
+        console.log('the addition of a and b is a+b');
+        console.log(`the addition of ${a} and ${b} is ${a+b}`);
+        
+        //inbuilt method 
+        //1.length
+        let str3="kolkata";
+        console.log(str3.length);
+        //2.toUpperCase()
+        let str4="kolkata";
+        console.log(str4.toUpperCase());
+        //toLowerCase
+        let str5="KOLKATA"
+        console.log(str5.toLowerCase());
+        //4.chartAt(index)
+        let str6="kolkata"
+        console.log(str6.charAt(2));
+        console.log(str6.charAt(4));
+
+        let str7="level";
+        let rev="";
+        for (let i=str7.length-1;i>=0;i--){
+            rev=rev+str7.charAt(i);
+        }
+        if(str7==rev){
+            console.log("palindrime");
+            
+        }
+        else{
+            console.log("not a palindrome");
+            
+        }
+
+        let str8="kolkata";
+        for(let i=0;i<str8.length;i++){
+            let ch=str8.charAt(i);
+            if(ch=='a' || ch=='e' || ch=='i'|| ch =='o' || ch=="u"){
+                console.log(ch);
+                
+
+            }
+        }
+        //charCodeAt(index)
+        let str9="kolkata";
+        console.log(str9.charCodeAt(4));
+        console.log(str9.charCodeAt(0));
+        //replace(old char,new char)
+        let str10="kolkata";
+        console.log(str10.replace("k","o"));
+        //replaceAll(old,new)
+        let str11="kolkata";
+        console.log(str11.replaceAll("k","o"));
+        //split(seperator)
+        let str12="kolkata";
+        console.log(str12.split(""));
+        let str13="kolkata is the city of joy";
+        console.log(str13.split(" "));
+        //trimStart()
+        let str14="    kolkata     ";
+        console.log(str14.length);
+        let aa=str14.trimStart();
+        console.log(aa.length);
+        //trimEnd
+        let end=aa.trimEnd();
+        console.log(end.length);
+        //trim
+        let str15="   kolkata       ";
+        let ab=str15.trim();
+        console.log(ab.length)
+        //padStart(target length,char);
+        let str16="5";
+        console.log(str16.padStart(5,'0'));
+        //padend
+        let str17="5";
+        console.log(str17.padEnd(5,'a'));
+        //slice(start,end)
+        let str18="kolkata";
+        console.log(str18.slice(0,5));//ending is exclusive
+        console.log(str18.slice(0));
+        console.log(str18.slice(-6,-1));
+
+        //subString(start,end)
+        let str19="kolkata";
+        console.log(str19.substring(0,5));
+
+        //substr(start,how many character to fetch)
+        let str20="kolkata";
+        console.log(str20.substr(0,5));
+        //indexOf()
+        let str21="kolkataisallgoodwell";
+        console.log(str21.indexOf("a"));
+        //lastindexOf()
+        console.log(str21.lastIndexOf("a"));
+        //includes()
+        let str22="parthasarathi";
+        console.log(str22.includes("x"));
+        console.log(str22.includes("a"));
+        //concat()
+        let str23="Raj";
+        let str24="rachitaram";
+        let str25="Ramya";
+        console.log(str23.concat("",str24,"",str25));
+        //endwith()
+        let str26="kolkata";
+        console.log(str26.endsWith("a"));
+        console.log(str26.endsWith("z"));
+        //startsWith()
+        let str27="kolkata";
+        console.log(str27.startsWith("k"));
+        console.log(str27.startsWith("z"));
+        //repeat()
+        let str28="raj";
+        console.log(str28.repeat(10));
+        //serach()
+        let str29="kolkata";
+        console.log(str28.search("a"));
+        
+        
+        
+        
+        
+
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+    </script>
+</body>
+</html>
